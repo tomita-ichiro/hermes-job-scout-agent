@@ -1,0 +1,17 @@
+{
+  "name": "hermes-job-scout-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous Hermes AI Agent skill, weekday Telegram cron routine, and deterministic offline HTML dashboard generator for grounded Malaysian tech job scouting.",
+  "scripts": {
+    "build:dashboard": "node scripts/build-dashboard.mjs",
+    "verify": "node scripts/verify-repo.mjs",
+    "test": "node scripts/verify-repo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Ichiro Tomita",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+my_profile.txt
+seen_jobs.csv
+latest_jobs_report.md
+jobs_dashboard.html
+*.local.json
+*.zip
+.DS_Store
+Thumbs.db

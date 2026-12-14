@@ -1,0 +1,9 @@
+Candidate Level: Fresh Graduate (0-1 year experience)
+Target Roles: AI / Automation Engineer, Junior Cybersecurity Analyst, Junior Software Developer, Graduate Tech Engineer
+Preferred Locations: Selangor, Kuala Lumpur (Hybrid, On-site, or Remote in Malaysia)
+Target Salary Range: RM3,500 - RM5,000 / month (adjust to your preference)
+Core Skills: Python, Linux, Networking, AI Automation (n8n, AI Agents, RAG), Git, Web Fundamentals, Cybersecurity Fundamentals
+Must-Have Rules:
+- Exclude senior roles requiring 3+ years of experience
+- Prefer roles in Malaysia (Selangor / KL / Remote MY)
+- Only include real job listings from direct listing pages actually opened with a working Apply control
